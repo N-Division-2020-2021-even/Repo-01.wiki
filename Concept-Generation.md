@@ -21,4 +21,4 @@
 20) Smooth process without any interruptions	
 
 ## B) Function Tree:
-![Function Tree](file:///C:/Users/lenovo/Pictures/Screenshots/Screenshot%20(35).png)
+
