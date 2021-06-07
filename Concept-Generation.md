@@ -12,13 +12,12 @@
 11) Handle the dirt after the process
 12) Sense the cleanliness of the wiping material and give notification for change of material
 13) Three modes (Start,Pause,Stop) for smooth running
-14)Grip the wiper with the machine
+14) Grip the wiper with the machine
 15) Stop the process after the task is completed
 16) Grip the screen with wiper
 17) Noiseless functioning
 18) Should not damage the screen
-19) Use shaft to convert rotatory motion of the motor to linear motion of the material	
-20) Smooth process without any interruptions	
+19) Smooth process without any interruptions	
 
 ## B) Function Tree:
 
