@@ -15,4 +15,4 @@
 
 
 # Problem Definition:
-Design a light weight laptop screen wiping machine, the machine should be placed separately from the screen. The machine will be used by a single user at a time and should not be more than 2ft X 2ft X 2ft of size. The machine must perform dry clean and should work on electricity. Machine should complete its work within a minute. It should clean entire screen. It should consist of alerting system and should alert the user after certain task is accomplished.
+**Design a light weight laptop screen wiping machine, the machine should be placed separately from the screen. The machine will be used by a single user at a time and should not be more than 2ft X 2ft X 2ft of size. The machine must perform dry clean and should work on electricity. Machine should complete its work within a minute. It should clean entire screen. It should consist of alerting system and should alert the user after certain task is accomplished.**
