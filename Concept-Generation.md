@@ -1,4 +1,4 @@
-![Function Tree](///C:/Users/lenovo/Pictures/Screenshots/Screenshot%20(35).png)## A) List of functions:
+## A) List of functions:
 1) Machine should stand on any kind of surface
 2) Wipe the full screen
 3) Alert when wiping process is completed
