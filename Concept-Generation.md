@@ -19,3 +19,6 @@
 18) Should not damage the screen
 19) Use shaft to convert rotatory motion of the motor to linear motion of the material	
 20) Smooth process without any interruptions	
+
+## B) Function Tree:
+![Function Tree](file:///C:/Users/lenovo/Pictures/Screenshots/Screenshot%20(35).png)
