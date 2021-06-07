@@ -1,4 +1,4 @@
-## A) List of functions:
+![Function Tree](///C:/Users/lenovo/Pictures/Screenshots/Screenshot%20(35).png)## A) List of functions:
 1) Machine should stand on any kind of surface
 2) Wipe the full screen
 3) Alert when wiping process is completed
@@ -21,4 +21,4 @@
 20) Smooth process without any interruptions	
 
 ## B) Function Tree:
-https://in.images.search.yahoo.com/images/view;_ylt=AwrwJSHAPL5gyA0AEnm9HAx.;_ylu=c2VjA3NyBHNsawNpbWcEb2lkA2NmY2FjNTdkM2Y3NTZkMTRjMTdlYzgzNmViNzA2ZDkxBGdwb3MDMTEEaXQDYmluZw--?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dflower%26fr%3Dmcafee%26fr2%3Dpiv-web%26tab%3Dorganic%26ri%3D11&w=1920&h=1920&imgurl=www.atozflowers.com%2Fwp-content%2Fuploads%2F2018%2F09%2Fflowers-2130810_1920.jpg&rurl=https%3A%2F%2Fwww.atozflowers.com%2Fflower%2Fscabiosa%2F&size=1235.3KB&p=flower&oid=cfcac57d3f756d14c17ec836eb706d91&fr2=piv-web&fr=mcafee&tt=Scabiosa+%28Scabious%3B+Pincushion+Flower%29+%7C+A+to+Z+Flowers&b=0&ni=21&no=11&ts=&tab=organic&sigr=CKZqAbSxwF17&sigb=72K4vXJnyaKU&sigi=VfIWS8trCKX.&sigt=qodoynCY3bwP&.crumb=qAPMjrdjc/w&fr=mcafee&fr2=piv-web
+![Function Tree](file:///C:/Users/lenovo/Pictures/Screenshots/Screenshot%20(35).png)
