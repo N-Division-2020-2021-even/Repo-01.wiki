@@ -20,4 +20,3 @@
 19) Smooth process without any interruptions	
 
 ## B) Function Tree:
-
