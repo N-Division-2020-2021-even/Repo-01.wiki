@@ -21,7 +21,7 @@
 
 ## B) Function Tree:
 
-![Screenshot (35)](https://user-images.githubusercontent.com/83768627/121057804-4c7ea480-c7dd-11eb-8545-6b557c225c57.png)
+![Screenshot (38)](https://user-images.githubusercontent.com/83768627/121120557-6b138880-c83b-11eb-9b90-aae58c0a0c1e.png)
 
 ## C) Morphological Chart:
 
