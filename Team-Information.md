@@ -1,6 +1,5 @@
-# Engineering exploration
-## Project :Laptop Wiping Machine
-### Student information
+### Need Statement: Laptop Wiping Machine
+### Design Team Details
 |Sl.No|Name|USN|
 |-----|----|---|
 |1.|Prashant S H|01fe20bec169|
