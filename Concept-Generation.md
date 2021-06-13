@@ -27,5 +27,5 @@
 
 
 ## D) Generated Concepts:
-1.
+1)
 ![f0568967-bfea-4c7f-b83b-797959ba5b81](https://user-images.githubusercontent.com/83768627/121807964-02ca0a00-cc74-11eb-9e2e-f55cb44fcb0b.jpg)
