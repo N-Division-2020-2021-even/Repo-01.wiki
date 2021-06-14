@@ -30,3 +30,7 @@
 1)
 ![fde598c1-ba3e-43de-a9dd-ad92d21466bc](https://user-images.githubusercontent.com/83768627/121808317-7c162c80-cc75-11eb-9e07-d538d8990fd0.jpg)
 
+2)
+![1116155a-4dae-4080-aa38-54b5527bf576](https://user-images.githubusercontent.com/83768627/121905931-3ece9f00-cd48-11eb-8219-56544f8c786e.jpg)
+
+
