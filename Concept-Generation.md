@@ -24,7 +24,7 @@
 ![Screenshot (38)](https://user-images.githubusercontent.com/83768627/121120557-6b138880-c83b-11eb-9b90-aae58c0a0c1e.png)
 
 ## C) Morphological Chart:
-
+![d63fa200-f486-4e54-8eba-3cc8a19ebc01](https://user-images.githubusercontent.com/83768627/121905747-19419580-cd48-11eb-8b08-839afe73a37a.jpg)
 
 ## D) Generated Concepts:
 1)
