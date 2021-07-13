@@ -22,7 +22,7 @@ So, **Torque TL**= (0.292*10*0.03)/2= 0.0438 N-m
             
 **Factor of Safety (FOS) = 1.5**
             
-**Total torque with FOS **= 1.5*0.0438
+**Total torque with FOS**= 1.5*0.0438
                                   = 0.0657 N-m
                                 T = 0.669 kg-cm
            
