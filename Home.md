@@ -1,4 +1,4 @@
-# LAPTOP WIPING MACHINE :--
+# LAPTOP WIPING MACHINE :-
 
 |.|
 |-----------------------|
