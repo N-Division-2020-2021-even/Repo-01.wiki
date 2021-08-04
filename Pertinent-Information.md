@@ -26,5 +26,5 @@
 
 **Round Belt Pulleys Information. Round belt pulleys are mechanical devices which transmit rotational motion around an axle. They are used to lift loads or to apply/transmit power. The round belt pulley accommodates a belt, cable, or rope in a groove around the circumference of the device to guide the drive element.**
 
-**A tried and true power transmission technique is the traditional belt and pulley system. They're used in many applications, from automotive uses to agricultural equipment, to factory floor applications for driving all kinds of machinery.**************************
+**A tried and true power transmission technique is the traditional belt and pulley system. They're used in many applications, from automotive uses to agricultural equipment, to factory floor applications for driving all kinds of machinery.**
 
