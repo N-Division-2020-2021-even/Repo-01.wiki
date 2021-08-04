@@ -1,7 +1,7 @@
 **Many laptop users neglect to clean their machines. It's just as vital to maintain a laptop physically clean as it is to keep it free of viruses and other harmful assaults. Dirt, dust, and grime may collect in a variety of places on laptops.**
 **Leaving a laptop dirty poses a significant risk to your computer. When a laptop is not cleaned on a regular basis, air flow might be limited, resulting in overheating. Overheating might result in hardware failure.** 
 
-![](https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/laptop-with-a-sad-crying-emoji-face-is-seen-displayed-in-news-photo-1573066905.jpg?resize=480:*)
+![](https://media2.giphy.com/media/3oKGzgNfssFG1xlwC4/giphy.gif)
 
 ## Perks of Wiping Your Laptop:
 
@@ -27,4 +27,7 @@
 **Round Belt Pulleys Information. Round belt pulleys are mechanical devices which transmit rotational motion around an axle. They are used to lift loads or to apply/transmit power. The round belt pulley accommodates a belt, cable, or rope in a groove around the circumference of the device to guide the drive element.**
 
 **A tried and true power transmission technique is the traditional belt and pulley system. They're used in many applications, from automotive uses to agricultural equipment, to factory floor applications for driving all kinds of machinery.**
+
+
+![](https://i.ytimg.com/vi/QJgFafNMO-8/maxresdefault.jpg)
 
